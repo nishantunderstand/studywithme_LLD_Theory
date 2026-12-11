@@ -1,4 +1,14 @@
 
+Scaler : Last Session Recap
+
+[[UML 1 IS-A HAS-A USES-A Inheritance Relationship]]
+
+Class Relationship 
+1. IS-A  : Inheritance, Implementation
+2. HAS-A : Association, Aggregation , Composition
+3. USES-A
+
+---
 
 What am I designing ?
 1. Entity System
@@ -12,3 +22,15 @@ How will User Interact with it ?
 1. RESTAPI
 2. CLI
 3. Hard Code Main()
+
+---
+
+LLD 6 Step Framework
+1. Problem Statement & Aligment
+2. Gather Requirements (5-6)
+3. Clarify Requirements & Edge Cases
+4. Class Diagram
+5. End-to-End Working Coding
+
+---
+MVC
