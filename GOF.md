@@ -1,10 +1,8 @@
-![[GOF Types Class and Object.png]]
 
-
-
-![[GOF Types.png]]
-
+![[GOF Design Pattern]]
 
 ![[GOF Relation.png]]
 
-[[GOF Design Pattern]]
+![[GOF Types Class and Object.png]]
+
+![[GOF Types.png]]
