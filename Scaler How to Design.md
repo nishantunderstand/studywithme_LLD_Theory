@@ -32,5 +32,20 @@ LLD 6 Step Framework
 4. Class Diagram
 5. End-to-End Working Coding
 
+Alignment -> gather -> clarify -> class diagram -> schema -> working code
+
 ---
 MVC
+
+
+Package Name 
+- Model
+	- Enum
+- View
+- Controller
+- Service
+- Reposistory
+- strategy
+
+As soon it explode, 
+You start creating package to Handle the overload.
