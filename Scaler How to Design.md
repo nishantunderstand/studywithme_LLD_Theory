@@ -1,7 +1,6 @@
 
 Scaler : Last Session Recap
 
-[[UML 1 IS-A HAS-A USES-A Inheritance Relationship]]
 
 Class Relationship 
 1. IS-A  : Inheritance, Implementation
@@ -37,7 +36,6 @@ Alignment -> gather -> clarify -> class diagram -> schema -> working code
 ---
 MVC
 
-
 Package Name 
 - Model
 	- Enum
@@ -49,3 +47,19 @@ Package Name
 
 As soon it explode, 
 You start creating package to Handle the overload.
+
+
+
+
+----
+How to implement InMemory ?
+```java
+private final Map<Long, Room> rooms = new ConcurrentHashMap<>();
+private final AtomicLong idCounter = new AtomicLong(0);
+
+```
+
+
+String -> Enum 
+Both are not Same 
+Sometime you need to convert String to Enum

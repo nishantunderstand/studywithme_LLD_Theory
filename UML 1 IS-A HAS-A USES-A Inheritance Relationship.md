@@ -12,3 +12,7 @@
 
 
 ![[UML-IS-A-HAS-A-USES-A-Relationship.png]]
+
+---
+
+(has-a, has-many, uses-a, is-a)
